@@ -97,8 +97,7 @@ app.use((req, res, next) => {
 });
 
 app.get("/", (req, res) => {
-  res.send("Hello i am root!");
-  console.log(req.session.cookie);
+  res.redirect("/listings")
 });
 
 app.use("/listings", listingRouter);
